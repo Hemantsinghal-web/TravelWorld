@@ -141,10 +141,10 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
-    'http://localhost:5174',
+    'http://localhost:5174', 
     'http://localhost:5175',
-    'https://your-frontend-domain.vercel.app',  # Replace with your actual frontend URL
-    'https://your-railway-app.railway.app',     # Replace with your Railway URL
+    'https://travel-world-ruby.vercel.app',  # ✅ tumhara frontend
+    'https://travelworld-1-dv19.onrender.com',  # ✅ tumhara backend
 ]
 CORS_ALLOW_CREDENTIALS = True
 
